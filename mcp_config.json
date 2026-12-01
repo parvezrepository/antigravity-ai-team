@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp"
+      ]
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest"
+      ]
+    },
+    "exa": {
+      "serverUrl": "https://mcp.exa.ai/mcp?client=agent-plugin",
+      "headers": {
+        "x-exa-source": "agent-plugin"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Backups & logs
+*.bak
+*.bak.*
+*.log
+*.tmp
+
+# Credentials & local secrets (NEVER commit)
+.env
+.env.*
+oauth_creds.json
+google_accounts.json
+installation_id
+*.pem
+*.key

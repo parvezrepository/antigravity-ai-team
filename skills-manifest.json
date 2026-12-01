@@ -1,0 +1,228 @@
+{
+  "skills_repos": [
+    {
+      "repo": "addyosmani/agent-skills",
+      "sparse_paths": ["skills"],
+      "mappings": [
+        { "src_root": "skills", "exclude": ["test-driven-development"] }
+      ]
+    },
+    {
+      "repo": "obra/superpowers",
+      "sparse_paths": ["skills"],
+      "mappings": [
+        { "src_root": "skills" }
+      ]
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "sparse_paths": [".agent/skills/impeccable"],
+      "mappings": [
+        { "src": ".agent/skills/impeccable", "name": "impeccable" }
+      ]
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sparse_paths": [".claude/skills"],
+      "mappings": [
+        { "src_root": ".claude/skills" }
+      ]
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "sparse_paths": ["skills"],
+      "mappings": [
+        { "src_root": "skills" }
+      ]
+    },
+    {
+      "repo": "vercel/next.js",
+      "sparse_paths": ["skills"],
+      "mappings": [
+        {
+          "src_root": "skills",
+          "include": [
+            "next-bundle-optimizer",
+            "next-cache-components-adoption",
+            "next-cache-components-optimizer",
+            "next-dev-loop",
+            "next-partial-prefetching-adoption",
+            "next-partial-prefetching-optimizer"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "microsoft/playwright-cli",
+      "sparse_paths": ["skills/playwright-cli"],
+      "mappings": [
+        { "src": "skills/playwright-cli", "name": "playwright-cli" }
+      ]
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "sparse_paths": ["skills"],
+      "mappings": [
+        { "src_root": "skills" }
+      ]
+    },
+    {
+      "repo": "OthmanAdi/planning-with-files",
+      "sparse_paths": [".gemini/skills/planning-with-files"],
+      "mappings": [
+        { "src": ".gemini/skills/planning-with-files", "name": "planning-with-files" }
+      ]
+    },
+    {
+      "repo": "tobi/qmd",
+      "sparse_paths": ["skills/qmd"],
+      "mappings": [
+        { "src": "skills/qmd", "name": "qmd" }
+      ]
+    },
+    {
+      "repo": "upstash/context7",
+      "sparse_paths": [
+        "plugins/antigravity/context7/skills/context7-mcp",
+        "skills/find-docs",
+        "skills/context7-cli"
+      ],
+      "mappings": [
+        { "src": "plugins/antigravity/context7/skills/context7-mcp", "name": "context7-mcp" },
+        { "src": "skills/find-docs", "name": "find-docs" },
+        { "src": "skills/context7-cli", "name": "context7-cli" }
+      ]
+    },
+    {
+      "repo": "exa-labs/exa-mcp-server",
+      "sparse_paths": ["skills"],
+      "mappings": [
+        { "src_root": "skills" }
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "sparse_paths": ["skills"],
+      "mappings": [
+        { "src_root": "skills" }
+      ]
+    },
+    {
+      "repo": "google/agents-cli",
+      "sparse_paths": ["skills"],
+      "mappings": [
+        { "src_root": "skills" }
+      ]
+    },
+    {
+      "repo": "genkit-ai/genkit",
+      "sparse_paths": [".agents/skills"],
+      "mappings": [
+        { "src_root": ".agents/skills" }
+      ]
+    },
+    {
+      "repo": "Master-cai/Research-Paper-Writing-Skills",
+      "sparse_paths": ["research-paper-writing"],
+      "mappings": [
+        { "src": "research-paper-writing", "name": "research-paper-writing" }
+      ]
+    },
+    {
+      "repo": "HKUSTDial/Supervisor-Skills",
+      "sparse_paths": ["skills"],
+      "mappings": [
+        { "src_root": "skills" }
+      ]
+    },
+    {
+      "repo": "Imbad0202/academic-research-skills",
+      "sparse_paths": [
+        "academic-paper",
+        "academic-paper-reviewer",
+        "academic-pipeline",
+        "deep-research",
+        "sr-screener",
+        "shared"
+      ],
+      "extra_files": ["MODE_REGISTRY.md"],
+      "mappings": [
+        { "src": "academic-paper", "name": "academic-paper", "sync_shared": true },
+        { "src": "academic-paper-reviewer", "name": "academic-paper-reviewer", "sync_shared": true },
+        { "src": "academic-pipeline", "name": "academic-pipeline", "sync_shared": true },
+        { "src": "deep-research", "name": "ars-deep-research", "rename_frontmatter": true, "sync_shared": true },
+        { "src": "sr-screener", "name": "sr-screener", "sync_shared": true }
+      ]
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "sparse_paths": [
+        "skills/python-pro",
+        "skills/async-python-patterns",
+        "skills/fastapi-pro",
+        "skills/python-testing-patterns",
+        "skills/python-performance-optimization",
+        "skills/typescript-pro",
+        "skills/modern-javascript-patterns",
+        "skills/nodejs-backend-patterns",
+        "skills/nextjs-app-router-patterns",
+        "skills/tailwind-design-system",
+        "skills/postgresql",
+        "skills/sql-pro",
+        "skills/sql-optimization-patterns",
+        "skills/database-architect",
+        "skills/ai-engineer",
+        "skills/rag-implementation",
+        "skills/prompt-engineering-patterns",
+        "skills/ml-engineer",
+        "skills/mermaid-expert",
+        "skills/openapi-spec-generation",
+        "skills/github-actions-templates",
+        "skills/git-advanced-workflows",
+        "skills/backend-architect",
+        "skills/microservices-patterns",
+        "skills/auth-implementation-patterns",
+        "skills/security-auditor"
+      ],
+      "mappings": [
+        {
+          "src_root": "skills",
+          "include": [
+            "python-pro",
+            "async-python-patterns",
+            "fastapi-pro",
+            "python-testing-patterns",
+            "python-performance-optimization",
+            "typescript-pro",
+            "modern-javascript-patterns",
+            "nodejs-backend-patterns",
+            "nextjs-app-router-patterns",
+            "tailwind-design-system",
+            "postgresql",
+            "sql-pro",
+            "sql-optimization-patterns",
+            "database-architect",
+            "ai-engineer",
+            "rag-implementation",
+            "prompt-engineering-patterns",
+            "ml-engineer",
+            "mermaid-expert",
+            "openapi-spec-generation",
+            "github-actions-templates",
+            "git-advanced-workflows",
+            "backend-architect",
+            "microservices-patterns",
+            "auth-implementation-patterns",
+            "security-auditor"
+          ]
+        }
+      ]
+    }
+  ],
+  "plugins": [
+    {
+      "repo": "google/elephant-goldfish-model",
+      "name": "egm"
+    }
+  ]
+}
